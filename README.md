@@ -10,7 +10,7 @@ Third-year Computer Engineering undergraduate at the University of Sri Jayewarde
 
 ## Objective
 
-Seeking a **6-month internship in Digital Forensics, Web Application Security, or SOC Operations** starting **January 2027**, where I can contribute to log forensics, vulnerability remediation, alert triage, and incident documentation while learning from an engineering team.
+Seeking a **6-month internship in Cybersecurity, Network Engineering, or Systems / IT Operations** for the upcoming industrial training period in **early 2027**, where I can contribute to log monitoring, traffic analysis, vulnerability remediation, and infrastructure security while learning from an engineering team.
 
 ---
 
